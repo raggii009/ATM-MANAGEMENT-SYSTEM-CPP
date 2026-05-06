@@ -219,7 +219,7 @@ int main()
     cout << "        WELCOME TO ATM SYSTEM\n";
     cout << "=====================================\n";
 
-    // Sample user
+    
     ATM user("Raghav", 1234, 5000);
 
     if (user.authenticate())
